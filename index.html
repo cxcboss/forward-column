@@ -9,9 +9,10 @@
   <link rel="preload" href="./fleet.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./num.woff2" as="font" type="font/woff2" crossorigin>
   <title>我们往前冲</title>
-  <script type="module" crossorigin src="./assets/game-CATmHhy7.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/finish-BrKQwq2p.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-CKkeI6zT.css">
+  <script type="module" crossorigin src="./assets/game-YYlBiQ72.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-DR3CxK4p.js">
+  <link rel="modulepreload" crossorigin href="./assets/finish-BuQMshfV.js">
+  <link rel="stylesheet" crossorigin href="./assets/game-DV-g0b6d.css">
 </head>
 <body>
   <main id="stage">
@@ -21,15 +22,20 @@
     <nav>
       <button id="selector" data-cmd="map" aria-label="选关"></button>
       <div id="tools">
+        <button id="camp" data-cmd="camp" aria-label="营地"></button>
         <button data-cmd="sound" aria-label="音效" id="audio"></button>
         <button data-cmd="pause" aria-label="暂停" id="pause"></button>
       </div>
     </nav>
+    <div id="readout" hidden></div>
+    <div id="cinema" hidden><strong></strong><button data-cmd="skip">跳过</button></div>
     <div id="intro">
+      <div id="mission"></div>
       <div class="arrow"><span>‹‹</span><i></i><span>››</span></div>
       <strong>左右滑动，自动开火</strong>
     </div>
     <div id="tips"></div>
+    <div id="notice" hidden></div>
     <div id="dialog" hidden role="dialog" aria-modal="true" aria-labelledby="heading"><div id="card"></div></div>
     <div id="loading"><img src="./icon.svg" alt="">正在集结…</div>
   </main>
