@@ -5,14 +5,15 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
   <meta name="theme-color" content="#121c30">
   <meta name="description" content="左右移动蓝队，沿侧道接援军，打穿机关，挡住不断涌来的红色大军。">
+  <link rel="preload" as="image" href="./harbor.webp">
   <link rel="icon" href="./icon.svg">
   <link rel="preload" href="./fleet.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./num.woff2" as="font" type="font/woff2" crossorigin>
   <title>我们往前冲</title>
-  <script type="module" crossorigin src="./assets/game-YYlBiQ72.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-DR3CxK4p.js">
-  <link rel="modulepreload" crossorigin href="./assets/finish-BuQMshfV.js">
-  <link rel="stylesheet" crossorigin href="./assets/game-DV-g0b6d.css">
+  <script type="module" crossorigin src="./assets/game-BYRVG47u.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-BhaOB1a8.js">
+  <link rel="modulepreload" crossorigin href="./assets/finish-CaLGc9rF.js">
+  <link rel="stylesheet" crossorigin href="./assets/game-DBlZLt_s.css">
 </head>
 <body>
   <main id="stage">
@@ -27,7 +28,7 @@
         <button data-cmd="pause" aria-label="暂停" id="pause"></button>
       </div>
     </nav>
-    <div id="readout" hidden></div>
+    <div id="readout" hidden><span>兵力 <b id="strength"></b></span><span>首领 <b id="bosses"></b></span><small id="air"></small></div>
     <div id="cinema" hidden><strong></strong><button data-cmd="skip">跳过</button></div>
     <div id="intro">
       <div id="mission"></div>
@@ -36,8 +37,9 @@
     </div>
     <div id="tips"></div>
     <div id="notice" hidden></div>
+    <section id="home" aria-label="桥头营地" hidden></section>
     <div id="dialog" hidden role="dialog" aria-modal="true" aria-labelledby="heading"><div id="card"></div></div>
-    <div id="loading"><img src="./icon.svg" alt="">正在集结…</div>
+    <div id="loading"><img src="./icon.svg" alt="">我们往前冲</div>
   </main>
 </body>
 </html>
