@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>角色图鉴 · 我们往前冲</title>
+  <link rel="icon" href="./icon.svg">
+  <meta name="theme-color" content="#0e162b">
+  <style>
+    *{box-sizing:border-box;user-select:none;-webkit-tap-highlight-color:transparent}
+    html,body{margin:0;overflow:hidden;color:white;font-family:system-ui,sans-serif}
+    body{height:100vh;height:100dvh;display:flex;flex-direction:column;background:radial-gradient(ellipse 75% 88% at 50% 44%,#365988,#162b4a 62%,#0b1428);padding:max(env(safe-area-inset-top),16px) max(env(safe-area-inset-left),18px) max(env(safe-area-inset-bottom),18px)}
+    header{display:flex;justify-content:space-between;align-items:center;margin-inline:auto;width:min(1040px,100%);font-size:clamp(16px,2.24vh,22px);font-weight:900}
+    header div,a{display:flex;gap:.5em;align-items:center}
+    img{width:1.82em;border-radius:.44em}
+    a{text-decoration:none;color:#172240;background:linear-gradient(#ffef94,#ffb82d);font-size:.85em;padding:.62em 1.14em;border-radius:.7em;box-shadow:inset 0 -3px #a66526}
+    main{flex:1;min-height:0;position:relative;width:100%;margin:0 auto}
+    #display{position:absolute;width:100%;height:100%;inset:0;touch-action:none;cursor:grab}
+    #display:active{cursor:grabbing}
+    section{display:flex;align-items:center;flex-direction:column;gap:clamp(7px,1.65vh,21px);padding:0 0 .8vh}
+    h1{font-weight:950;letter-spacing:.045em;font-size:clamp(22px,4.1vh,43px);margin:0;text-shadow:0 .08em #10192e}
+    button{font:inherit;color:#f2f7ff;cursor:pointer;background:none;border:0;touch-action:manipulation;padding:0}
+    #modes{display:flex;gap:4px;align-items:center;background:#101c349e;border-radius:1em;padding:4px;border:1px solid #94acd833}
+    #modes button{padding:.55em 1.35em;font-size:clamp(13px,1.71vh,17px);color:#b8c8e7;font-weight:700;border-radius:.82em}
+    #modes [aria-pressed=true]{background:#486999;color:white;box-shadow:inset 0 1px #a7c4ef5c,0 2px 3px #0a112a66}
+    #row{display:flex;gap:min(1.37vw,10px);justify-content:center;margin-top:.72vh}
+    #row button{background:linear-gradient(#45669377,#263d65aa);border:2px solid #8badd042;border-radius:22%;width:min(11.3vw,9.5vh,85px);aspect-ratio:1;overflow:hidden}
+    #row button[aria-pressed=true]{border-color:#ffce45;background:linear-gradient(#677b98,#8c5e25);box-shadow:0 0 0 2px #192e4b,0 0 16px #ffb7404f}
+    #row canvas{width:100%;height:100%;display:block}
+    #hint{font-size:clamp(12px,1.65vh,15px);color:#adc2e2;display:flex;align-items:center;gap:.4em}
+    svg{width:1.38em;height:1.38em}
+    @media(max-height:520px) and (orientation:landscape){
+      body{display:grid;grid-template-columns:1fr 42%;grid-template-rows:auto 1fr;padding:8px 14px}
+      header{grid-column:1/3}section{align-self:center}main{height:100%}#row button{width:min(5.2vw,11vh)}#row{gap:3px}
+    }
+  </style>
+  <script type="module" crossorigin src="./assets/models-DS6llWpG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/finish-BrKQwq2p.js">
+</head>
+<body>
+  <header><div><img src="./icon.svg" alt="">我们往前冲</div><a href="./">进入游戏 ▶</a></header>
+  <main><canvas id="display" aria-label="可拖动旋转的三维角色"></canvas></main>
+  <section>
+    <h1 aria-live="polite"></h1>
+    <div id="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 8C-2 11 3 16 12 16S26 11 19 8M10 13l3 3-3 3"/></svg>左右拖动旋转</div>
+    <div id="modes"><button>待命</button><button>行进</button><button>重击</button></div>
+    <div id="row"></div>
+  </section>
+</body>
+</html>
